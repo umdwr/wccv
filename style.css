@@ -1,5 +1,4 @@
 :root{--ink:#333;--mut:#707070;--line:#eaeaea;--bg:#f1f1f1;--card:#fff;--side:#fff}
-@media(prefers-color-scheme:dark){:root{--ink:#e4e4e4;--mut:#a5a5a5;--line:#34363c;--bg:#17181b;--card:#202226;--side:#1b1c1f}}
 *{box-sizing:border-box}
 html{-webkit-hyphens:auto;hyphens:auto}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 "Noto Serif",Georgia,serif}
